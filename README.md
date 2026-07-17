@@ -8,5 +8,5 @@ Demonstrated live at the Super Friday workshop with student participants authori
 
 ## Tech
 
-- React (single component, `EventMakAR.jsx`)
-- Outputs Unity compatible JSON event sequences
+* React (single component, `EventMakAR.jsx`)
+* Outputs Unity compatible JSON event sequences
